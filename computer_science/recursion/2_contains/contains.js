@@ -1,5 +1,5 @@
 const contains = function (para, value) {
-  if (para === value) {
+  if (Object.is(para, value)) {
     return true;
   } else if (typeof para == 'object' && para !== null && para !== undefined) {
     for (const element of Object.values(para)) {
