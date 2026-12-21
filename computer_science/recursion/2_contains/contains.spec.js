@@ -34,23 +34,23 @@ describe('contains', () => {
     expect(contains(object, '44')).toBe(false);
   });
 
-  test.skip('false if the provided string is not a value within the object', () => {
+  test('false if the provided string is not a value within the object', () => {
     expect(contains(object, 'bar')).toBe(false);
   });
 
-  test.skip('true if provided string is within the object, even if duplicated', () => {
+  test('true if provided string is within the object, even if duplicated', () => {
     expect(contains(object, 'e')).toBe(true);
   });
 
-  test.skip('true if the object contains the same object by reference', () => {
+  test('true if the object contains the same object by reference', () => {
     expect(contains(object, meaningOfLifeArray)).toBe(true);
   });
 
-  test.skip('false if no matching object reference', () => {
+  test('false if no matching object reference', () => {
     expect(contains(object, [42])).toBe(false);
   });
 
-  test.skip('true if NaN is a value within the object', () => {
+  test('true if NaN is a value within the object', () => {
     expect(contains(object, NaN)).toBe(true);
   });
 
