@@ -3,8 +3,10 @@ const totalIntegers = function (arr) {
   for (const item of convertedToArray) {
     if (Array.isArray(item)) {
       totalIntegers(item);
-    } else {
+    } else if (Number.isInteger(item)) {
       return 1 + totalIntegers(convertedToArray.slice(1));
+    } else {
+      return 0 + totalIntegers(convertedToArray.slice(1));
     }
   }
   return 0;
